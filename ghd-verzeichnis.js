@@ -103,8 +103,7 @@
         { n: 'Video + Text', u: B + '/moment.greathairday/video.html', k: 'reel' },
         { n: 'Clips & Fotos', u: B + '/moment.greathairday/montage.html', k: 'montage bilder' },
         { n: 'Spruch-Vorlagen', u: B + '/moment.greathairday/sprueche.html', k: 'sprüche zitate' } ] },
-      { n: 'Wörni', s: 'KI-Assistent & Aufträge', i: 'bot', u: B + '/index.greathairday/schaltzentrale.html', k: 'ki assistent aufträge aufgaben schaltzentrale tagesübersicht', kids: [
-        { n: 'Sprechen', u: B + '/index.greathairday/mikro.html', k: 'mikro diktieren sprache' } ] }
+      { n: 'Wörni', s: 'KI-Assistent & Aufträge', i: 'bot', u: B + '/index.greathairday/schaltzentrale.html', k: 'ki assistent aufträge aufgaben schaltzentrale tagesübersicht' }
     ] },
     { t: 'Website', chefin: true, apps: [
       { n: 'Website', s: 'greathairday.at', i: 'globe', u: W + '/', k: 'homepage internetseite online', kids: [

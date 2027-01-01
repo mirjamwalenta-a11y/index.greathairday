@@ -1373,10 +1373,14 @@ const fabLabel   = document.getElementById('fabLabel');
 let fabListening = false;
 let fabRec       = null;
 
+// „Sprechen“ (Wörni antwortet per KI) ist ausgeblendet. Zum Einschalten auf true
+// stellen; dafür muss die Edge Function rapid-service (Repo Team) eingespielt sein.
+const SPRECHEN_AN = false;
+
 // FAB nur auf Home-Screen anzeigen
 function updateFabVisibility() {
   const homeActive = document.getElementById('screen-home').classList.contains('active');
-  homeActive ? fab.classList.add('visible') : fab.classList.remove('visible');
+  SPRECHEN_AN && homeActive ? fab.classList.add('visible') : fab.classList.remove('visible');
 }
 
 // showScreen patchen damit FAB mitbekommt wann Home aktiv ist
