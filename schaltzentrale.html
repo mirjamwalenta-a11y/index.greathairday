@@ -370,8 +370,10 @@ async function szLogin() {
 function szZeigeApp() {
   document.getElementById('sz-login').style.display = 'none';
   document.getElementById('root').style.display = 'block';
+  // „Sprechen“ ist ausgeblendet (siehe SPRECHEN_AN in index.html). Zum Einschalten auf true stellen.
+  const SPRECHEN_AN = false;
   const fab = document.getElementById('ghd-mikro-fab');
-  if (fab) fab.style.display = 'flex';
+  if (fab && SPRECHEN_AN) fab.style.display = 'flex';
   szChefBereichAktiv = true;
   szInaktivitaetsTimerZuruecksetzen();
   // Erst JETZT (angemeldet) Daten laden – vorher lieferte der Server wegen RLS leere Listen

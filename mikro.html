@@ -117,8 +117,8 @@
   <!-- Status-Karte -->
   <div class="status-card">
     <div class="status-icon" id="statusIcon">🎤</div>
-    <div class="status-titel" id="statusTitel">Bereit zum Sprechen</div>
-    <div class="status-sub" id="statusSub">Tippe auf das Mikrofon und frag Wörni — oder diktiere eine neue Aufgabe.</div>
+    <div class="status-titel" id="statusTitel">Sprechen ist ausgeschaltet</div>
+    <div class="status-sub" id="statusSub">Neue Aufgaben kannst du in der <a href="schaltzentrale.html">Schaltzentrale</a> über „+ Aufgabe“ anlegen.</div>
   </div>
 
   <!-- Erkannter Text -->
@@ -140,7 +140,8 @@
   </div>
 
   <!-- Mikro-Button -->
-  <button class="mikro-btn" id="mikroBtn" onclick="starteSprache()">🎤</button>
+  <!-- ausgeblendet, siehe SPRECHEN_AN in index.html -->
+  <button class="mikro-btn" id="mikroBtn" style="display:none;" onclick="starteSprache()">🎤</button>
 
   <!-- Nochmal -->
   <div id="nochmalBereich" style="display:none; margin-top:12px;">
