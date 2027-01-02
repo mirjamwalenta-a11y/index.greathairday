@@ -105,6 +105,8 @@
       transition:background 0.15s;}
     .fab:hover{background:var(--accent-dark);}
     .fab:active{transform:scale(0.96);}
+    /* Offline-PIN-Knopf (ghd-sitzung.js) sitzt unten rechts: „+ Aufgabe“ links daneben statt darunter */
+    body:has(#ghd-pin-hinweis) .fab{right:calc(76px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));}
 
     /* ── Skeleton ── */
     .skeleton{background:var(--bg-soft);border-radius:var(--radius);height:80px;
